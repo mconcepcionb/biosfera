@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Tarro de miel con flores silvestres">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efe2c7"/>
+      <stop offset="100%" stop-color="#d4b081"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff7e5"/>
+      <stop offset="100%" stop-color="#dca24f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <ellipse cx="600" cy="770" rx="300" ry="60" fill="#8e6b44" opacity="0.18"/>
+  <rect x="430" y="220" width="340" height="430" rx="36" fill="url(#glass)"/>
+  <rect x="455" y="180" width="290" height="80" rx="24" fill="#ede1c9"/>
+  <rect x="500" y="330" width="200" height="160" rx="24" fill="#f3ecdf" opacity="0.8"/>
+  <g fill="#7d5d45" opacity="0.75">
+    <rect x="482" y="220" width="16" height="430" rx="8"/>
+    <rect x="702" y="220" width="16" height="430" rx="8"/>
+  </g>
+  <g transform="translate(180 560)">
+    <circle cx="110" cy="90" r="36" fill="#f1efe5"/>
+    <circle cx="110" cy="90" r="18" fill="#d38d4e"/>
+    <circle cx="80" cy="48" r="30" fill="#f1efe5"/>
+    <circle cx="80" cy="48" r="14" fill="#d38d4e"/>
+    <circle cx="148" cy="34" r="26" fill="#f1efe5"/>
+    <circle cx="148" cy="34" r="12" fill="#d38d4e"/>
+    <path d="M72 158C92 108 132 94 164 98C158 138 136 164 98 180Z" fill="#6b8750"/>
+  </g>
+  <g transform="translate(810 540)">
+    <circle cx="82" cy="96" r="32" fill="#f1efe5"/>
+    <circle cx="82" cy="96" r="14" fill="#d38d4e"/>
+    <circle cx="120" cy="52" r="28" fill="#f1efe5"/>
+    <circle cx="120" cy="52" r="12" fill="#d38d4e"/>
+    <circle cx="44" cy="48" r="24" fill="#f1efe5"/>
+    <circle cx="44" cy="48" r="10" fill="#d38d4e"/>
+    <path d="M24 162C42 122 68 102 124 108C112 148 84 176 42 188Z" fill="#728e55"/>
+  </g>
+</svg>

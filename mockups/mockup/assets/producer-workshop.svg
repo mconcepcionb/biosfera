@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Taller de productor con estanterias y productos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#efe4d2"/>
+      <stop offset="100%" stop-color="#bba17e"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7efe2"/>
+      <stop offset="100%" stop-color="#d8c2a4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect x="120" y="90" width="1360" height="720" rx="40" fill="url(#wall)" opacity="0.88"/>
+  <rect x="240" y="170" width="440" height="500" rx="28" fill="#6d4f3e" opacity="0.18"/>
+  <rect x="890" y="160" width="470" height="520" rx="30" fill="#596c47" opacity="0.14"/>
+  <rect x="290" y="240" width="340" height="18" rx="9" fill="#83624b"/>
+  <rect x="290" y="380" width="340" height="18" rx="9" fill="#83624b"/>
+  <rect x="290" y="520" width="340" height="18" rx="9" fill="#83624b"/>
+  <g fill="#d1925b">
+    <rect x="325" y="178" width="54" height="62" rx="10"/>
+    <rect x="410" y="186" width="58" height="54" rx="12"/>
+    <rect x="504" y="184" width="48" height="56" rx="10"/>
+    <rect x="348" y="320" width="44" height="60" rx="12"/>
+    <rect x="432" y="330" width="72" height="50" rx="12"/>
+    <rect x="536" y="318" width="42" height="62" rx="10"/>
+    <rect x="324" y="460" width="70" height="58" rx="14"/>
+    <rect x="426" y="456" width="48" height="62" rx="12"/>
+    <rect x="520" y="462" width="58" height="56" rx="12"/>
+  </g>
+  <rect x="970" y="230" width="320" height="250" rx="22" fill="#f7f1e5"/>
+  <path d="M1020 440C1080 320 1160 280 1240 260C1248 350 1236 418 1188 468C1124 532 1056 528 1020 440Z" fill="#7c9663" opacity="0.85"/>
+  <circle cx="1140" cy="340" r="38" fill="#e7d7b4"/>
+  <g fill="#4f6a45" opacity="0.86">
+    <ellipse cx="1052" cy="618" rx="34" ry="78"/>
+    <ellipse cx="1116" cy="614" rx="34" ry="92"/>
+    <ellipse cx="1180" cy="620" rx="34" ry="84"/>
+    <ellipse cx="1242" cy="610" rx="34" ry="94"/>
+  </g>
+  <rect x="860" y="690" width="500" height="46" rx="23" fill="#7d5d46" opacity="0.5"/>
+</svg>
