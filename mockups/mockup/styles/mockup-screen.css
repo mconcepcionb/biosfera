@@ -551,39 +551,107 @@ a {
 }
 
 .asset-reserve {
-  background-image: url("https://source.unsplash.com/1600x900/?nature,reserve,landscape,mountains");
-  background-size: cover;
-  background-position: center;
+  background-image: url("../assets/photos/reserve-main.jpg");
+  background-position: center 58%;
+}
+
+.asset-reserve-alt {
+  background-image: url("../assets/photos/reserve-secondary.jpg");
+  background-position: center 52%;
 }
 
 .asset-workshop {
-  background-image: url("https://source.unsplash.com/1600x900/?artisan,workshop,craft,producer");
-  background-size: cover;
-  background-position: center;
+  background-image: url("../assets/photos/workshop.jpg");
+  background-position: center 46%;
 }
 
 .asset-honey {
-  background-image: url("https://source.unsplash.com/1200x900/?honey,jar,organic,food");
-  background-size: cover;
-  background-position: center;
+  background-image: url("../assets/photos/honey.jpg");
+  background-position: center 40%;
 }
 
 .asset-soap {
-  background-image: url("https://source.unsplash.com/1200x900/?soap,handmade,natural,cosmetic");
-  background-size: cover;
-  background-position: center;
+  background-image: url("../assets/photos/soap.jpg");
+  background-position: center 42%;
 }
 
 .asset-preserves {
-  background-image: url("https://source.unsplash.com/1200x900/?jam,preserves,jars,food");
-  background-size: cover;
-  background-position: center;
+  background-image: url("../assets/photos/preserves.jpg");
+  background-position: center 44%;
 }
 
 .asset-pack {
-  background-image: url("https://source.unsplash.com/1200x900/?gift,basket,artisan,products");
+  background-image: url("../assets/photos/pack.jpg");
+  background-position: center 50%;
+}
+
+.asset-cheese {
+  background-image: url("../assets/photos/cheese.jpg");
+  background-position: center 46%;
+}
+
+.asset-textile {
+  background-image: url("../assets/photos/textile.jpg");
+  background-position: center 48%;
+}
+
+.asset-cosmetic {
+  background-image: url("../assets/photos/cosmetic.jpg");
+  background-position: center 42%;
+}
+
+.asset-reserve,
+.asset-reserve-alt,
+.asset-workshop,
+.asset-honey,
+.asset-soap,
+.asset-preserves,
+.asset-pack,
+.asset-cheese,
+.asset-textile,
+.asset-cosmetic {
+  position: relative;
+  isolation: isolate;
   background-size: cover;
-  background-position: center;
+  background-repeat: no-repeat;
+  filter: saturate(0.82) contrast(1.04) brightness(0.94) sepia(0.08);
+}
+
+.asset-reserve::after,
+.asset-reserve-alt::after,
+.asset-workshop::after,
+.asset-honey::after,
+.asset-soap::after,
+.asset-preserves::after,
+.asset-pack::after,
+.asset-cheese::after,
+.asset-textile::after,
+.asset-cosmetic::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(34, 27, 20, 0.08) 0%, rgba(34, 27, 20, 0.16) 100%),
+    radial-gradient(circle at top right, rgba(241, 215, 169, 0.18), transparent 34%),
+    radial-gradient(circle at bottom left, rgba(88, 110, 68, 0.14), transparent 30%),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.015) 0 2px, transparent 2px 7px);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.asset-reserve > *,
+.asset-reserve-alt > *,
+.asset-workshop > *,
+.asset-honey > *,
+.asset-soap > *,
+.asset-preserves > *,
+.asset-pack > *,
+.asset-cheese > *,
+.asset-textile > *,
+.asset-cosmetic > * {
+  position: relative;
+  z-index: 1;
 }
 
 .banner-sm { min-height: 180px; }

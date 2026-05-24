@@ -249,11 +249,47 @@ a { overflow-wrap: anywhere; }
 .wire-box.hero-box { min-height: 240px; }
 .wire-box.media { min-height: 320px; }
 .wire-box.map {
+  position: relative;
   min-height: 260px;
   background:
     linear-gradient(180deg, #fbfbfb 0%, #f1f1f1 100%),
     repeating-linear-gradient(90deg, transparent 0 18px, rgba(0, 0, 0, 0.04) 18px 19px),
     repeating-linear-gradient(0deg, transparent 0 18px, rgba(0, 0, 0, 0.04) 18px 19px);
+}
+
+.wire-box.map::before {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 24% 34%, rgba(92, 92, 92, 0.75) 0 8px, transparent 9px),
+    radial-gradient(circle at 56% 48%, rgba(92, 92, 92, 0.75) 0 8px, transparent 9px),
+    radial-gradient(circle at 74% 26%, rgba(92, 92, 92, 0.75) 0 8px, transparent 9px),
+    radial-gradient(circle at 42% 72%, rgba(92, 92, 92, 0.75) 0 8px, transparent 9px),
+    linear-gradient(140deg, transparent 0 32%, rgba(120, 120, 120, 0.18) 32% 34%, transparent 34% 100%),
+    linear-gradient(28deg, transparent 0 54%, rgba(120, 120, 120, 0.18) 54% 56%, transparent 56% 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.08));
+  pointer-events: none;
+}
+
+.wire-box.map::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 112px;
+  height: 40px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 14px;
+  background:
+    linear-gradient(90deg, rgba(96, 96, 96, 0.55) 0 18px, transparent 18px 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(248, 248, 248, 0.88));
+  background-repeat: no-repeat;
+  background-size: 18px 2px, 100% 100%;
+  background-position: 14px 20px, 0 0;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) inset;
+  pointer-events: none;
 }
 
 .wire-box.media,
@@ -266,31 +302,33 @@ a { overflow-wrap: anywhere; }
     repeating-linear-gradient(-45deg, transparent 0 20px, rgba(0, 0, 0, 0.04) 20px 21px);
 }
 
+.wire-box.media::before,
+.wire-box.image-placeholder::before,
+.wire-box.gallery-placeholder::before,
 .wire-box.media::after,
 .wire-box.image-placeholder::after,
-.wire-box.gallery-placeholder::after,
-.wire-box.map::after {
+.wire-box.gallery-placeholder::after {
+  content: "";
   position: absolute;
-  right: 14px;
-  top: 14px;
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #6a6a6a;
-  border: 1px dashed var(--line-strong);
-  border-radius: 999px;
-  padding: 4px 8px;
-  background: rgba(255, 255, 255, 0.88);
+  left: 50%;
+  top: 50%;
+  width: 140%;
+  height: 2px;
+  background: rgba(106, 106, 106, 0.42);
+  transform-origin: center;
+  pointer-events: none;
+}
+
+.wire-box.media::before,
+.wire-box.image-placeholder::before,
+.wire-box.gallery-placeholder::before {
+  transform: translate(-50%, -50%) rotate(34deg);
 }
 
 .wire-box.media::after,
 .wire-box.image-placeholder::after,
 .wire-box.gallery-placeholder::after {
-  content: "[X]";
-}
-
-.wire-box.map::after {
-  content: "[X]";
+  transform: translate(-50%, -50%) rotate(-34deg);
 }
 
 .wire-box.chart {
